@@ -1,0 +1,46 @@
+; ==============================================================================
+; Term Macro Script (LxiSync)
+; 生成AI: Antigravity (Gemini)
+; 対象機器: LxiSync - VTI Instruments EX1401 PTPv2 同期データ収録
+; ==============================================================================
+TITLE, "LxiSync - VTI Instruments EX1401 PTPv2 同期データ収録"
+
+COMMAND, "SYNC_EX1401_CHECK_PTP_AND_CALC", "RESULT_DATA"
+,PARAM, "PTP_MCAST", Text, "PTPマルチキャストIP", "224.0.1.129"
+,PARAM, "PTP_TIMEOUT_MS", List, "状態監視タイムアウト(ms)", "1000", "500", "2000", "5000"
+,PARAM, "MAX_OFFSET_NS", List, "許容オフセット(ns)", "1000", "500", "5000", "10000"
+,PARAM, "LOCK_TIMEOUT_MS", List, "ロック待機時間(ms)", "5000", "1000", "10000", "30000"
+,PARAM, "FUTURE_MS", List, "未来トリガオフセット(ms)", "500", "100", "1000", "2000"
+,PARAM, "WAIT_LOCK_EN", List, "PTPロック待機実行", "true", "false"
+,PARAM, "TIMESTAMP_EN", List, "タイムスタンプ付加", "false", "true"
+,PARAM, "RESULT_DATA", Range, "PTP状態・未来時刻結果", ""
+,PARAM, "PTP_STAT", Work, "PTPステータス", ""
+,PARAM, "PTP_LOCK_STAT", Work, "PTPロック結果", ""
+,PARAM, "FUTURE_TS", Work, "未来タイムスタンプ", ""
+,SEQUENCE, 10, LxiSync_GetPtpStatus, "$PTP_MCAST$", "PTP_STAT", $PTP_TIMEOUT_MS$
+,SEQUENCE, 20, Judge, EQU, "$WAIT_LOCK_EN$", "true", #CALC_FUTURE#
+,SEQUENCE, 30, LxiSync_WaitPtpLock, $LOCK_TIMEOUT_MS$, $MAX_OFFSET_NS$, "PTP_LOCK_STAT", "$PTP_MCAST$"
+,SEQUENCE, #CALC_FUTURE#, LxiSync_CalcFutureTime, $FUTURE_MS$, "FUTURE_TS"
+,SEQUENCE, 45, Judge, EQU, "$TIMESTAMP_EN$", "true", #PARSE_NO_TS#
+,SEQUENCE, 50, Set_Data, "RESULT_DATA", "[ %s %s ] R:%s", "%s, %s, %s"
+,SEQUENCE, 52, Jump, #FINISH#
+,SEQUENCE, #PARSE_NO_TS#, Set_Data, "RESULT_DATA", "R:%s", "%s"
+,SEQUENCE, #FINISH#, Time_Stamp, false
+,SEQUENCE, 60, Exit
+
+COMMAND, "SYNC_EX1401_WTB_SYNC_TRIGGER"
+,PARAM, "WTB_CH", List, "WTBチャネル", "LXI0", "LXI1", "LXI2", "LXI3", "LXI4", "LXI5", "LXI6", "LXI7"
+,PARAM, "WTB_MODE", List, "WTB動作モード", "DRIVE", "RECEIVE", "WIREOR", "DISABLED"
+,PARAM, "WTB_POLARITY", List, "WTB極性", "RISING", "FALLING", "BOTH"
+,PARAM, "WTB_CFG", Work, "WTB構成結果", ""
+,PARAM, "WTB_TRIG", Work, "WTBトリガ結果", ""
+,SEQUENCE, 10, LxiSync_WtbConfig, "$WTB_CH$", "$WTB_MODE$", "$WTB_POLARITY$", "WTB_CFG"
+,SEQUENCE, 20, LxiSync_WtbTrigger, "$WTB_CH$", "WTB_TRIG"
+,SEQUENCE, 30, Exit
+
+COMMAND, "SYNC_EX1401_ALIGN_TIMESTAMP_DATA", "ALIGNED_DATA"
+,PARAM, "TIMESTAMP_SPEC", Text, "入力タイムスタンプ", "1700000000.000000000"
+,PARAM, "OFFSET_NS", List, "補正オフセット(ns)", "250", "0", "-250", "1000"
+,PARAM, "ALIGNED_DATA", Range, "時刻軸整列後データ", ""
+,SEQUENCE, 10, LxiSync_AlignTimestamp, "$TIMESTAMP_SPEC$", $OFFSET_NS$, "ALIGNED_DATA"
+,SEQUENCE, 20, Exit

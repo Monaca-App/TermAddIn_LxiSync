@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<TermEmulatorProfile Version="1.0">
+  <Channel ChannelId="0" Enabled="true" Name="Sample VTI_EX1401_Sync (LxiSync 224.0.1.129:320)" Mode="UdpEndpointDevice" ProtocolKey="LxiSync" ShareGlobalMemory="true">
+    <EndpointA PortName="COM10" BaudRate="9600" DataBits="8" Parity="None" StopBits="One" Handshake="None" ListenAddress="224.0.1.129" Port="320" PipeName="TermEmulatorPipe0" />
+    <EndpointB TargetHost="224.0.1.129" TargetPort="320" TargetPortName="COM11" TargetBaudRate="9600" />
+    <Framing DelimiterMode="Lf" IdleTimeoutMs="20" FixedFrameLength="8" CustomDelimiterHex="0A" EncodingName="ASCII" DefaultTerminator="\n" DefaultChecksum="None" />
+    <ProtocolOptions>
+      <ProtocolOption Key="BaseDelayMs" Value="5" />
+      <ProtocolOption Key="DefaultStb" Value="16" />
+      <ProtocolOption Key="DualStackIpv6" Value="true" />
+      <ProtocolOption Key="IdnResponse" Value="VTI Instruments,EX1401,SN20001,1.80" />
+      <ProtocolOption Key="SubAddress" Value="0" />
+      <ProtocolOption Key="MulticastAddress" Value="224.0.1.129" />
+    </ProtocolOptions>
+    <Rules>
+      <Rule RuleId="r001" Enabled="true" Name="PTP Sync Ack" Priority="10" PatternType="ContainsAscii" MatchPattern="SYNC" CaseSensitive="false" ReplyPayload="SYNC_LOCKED:EX1401" ReplyIsHex="false" ResponseDelayMs="5" AppendChecksum="None" AppendTerminator="true" MemoryWriteExpression="" />
+    </Rules>
+    <FaultInjection Enabled="false" Direction="TxOnly" BaseLatencyMs="20" JitterMs="5" ChunkSplitEnabled="false" ChunkSizeBytes="16" InterChunkGapMs="10" DropTrigger="EveryNPackets" DropEveryN="10" DropPercent="5" CorruptTrigger="EveryNPackets" CorruptKind="InvertLastTwoBytes" CorruptEveryN="10" CorruptPercent="5" DisconnectEveryNPackets="0" DisconnectHoldMs="500" />
+    <PeriodicEmit PeriodicEnabled="false" IntervalMs="2000" PeriodicPayload="+3.300000E+00" PeriodicIsHex="false" AppendChecksum="None" AppendTerminator="true" ScenarioEnabled="false" ScenarioLoop="true" />
+  </Channel>
+</TermEmulatorProfile>
