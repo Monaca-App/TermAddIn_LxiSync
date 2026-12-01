@@ -46,11 +46,11 @@
 
 TermAddIn メイン画面の **[通信モード(M)]** で **$(System.Collections.Hashtable.Mode)** を選択し、 **[通信ポート(C)] ➔ [プロパティ(P)]** を開くと、本エクステンション専用の **「LXI Sync」タブ** が表示されます。
 
-![TermAddIn_LxiSync 通信設定画面](https://github.com/Monaca-App/TermAddIn/raw/main/Manual/LxiSync/images/term_properties_lxisync.svg)
+![TermAddIn_LxiSync 通信設定画面](./Manual/LxiSync/images/term_properties_lxisync.svg)
 
 * **PTPv2 / 時刻同期設定**: IEEE 1588 PTPv2 ドメイン番号、同期方式・オフセット許容値、および WTB（Wired Trigger Bus）トリガ条件を設定します。
 * **時刻指定実行**: 複数計測器の同時トリガ・スケジュール実行に必要な既定パラメータを一元設定できます。
-* **詳細マニュアル**: 各設定項目の詳細および TermEmulator 仮想機器連携手順は、 **[LxiSync アドイン取扱説明書](https://github.com/Monaca-App/TermAddIn/blob/main/Manual/LxiSync/LxiSync取扱説明書.Md)** を参照してください。
+* **詳細マニュアル**: 各設定項目の詳細および TermEmulator 仮想機器連携手順は、 **[LxiSync アドイン取扱説明書](./Manual/LxiSync/LxiSync取扱説明書.Md)** を参照してください。
 
 ---
 ## 🔌 提供コマンド一覧（`LxiSync_*`）
