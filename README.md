@@ -44,12 +44,12 @@
 
 ## 🖥️ GUI 画面の構成と操作方法
 
-TermAddIn メイン画面の **[通信モード(M)]** で **$(System.Collections.Hashtable.Mode)** を選択し、 **[通信ポート(C)] ➔ [プロパティ(P)]** を開くと、本エクステンション専用の **「LXI Sync」タブ** が表示されます。
+TermAddIn メイン画面の **[通信モード(M)]** で **LXI Clock Sync / WTB (PTPv2)** を選択し、 **[通信ポート(C)] ➔ [プロパティ(P)]** を開くと、本エクステンション専用の **「LXI Sync」タブ** が表示されます。
 
 ![TermAddIn_LxiSync 通信設定画面](./Manual/LxiSync/images/term_properties_lxisync.svg)
 
-* **PTPv2 / 時刻同期設定**: IEEE 1588 PTPv2 ドメイン番号、同期方式・オフセット許容値、および WTB（Wired Trigger Bus）トリガ条件を設定します。
-* **時刻指定実行**: 複数計測器の同時トリガ・スケジュール実行に必要な既定パラメータを一元設定できます。
+* **PTPv2 既定接続設定**: PTP マルチキャストアドレス（既定 `224.0.1.129`）、ポート番号（既定 `319` ※PTP General 観測は UDP `320` を使用）、IP 優先モード、ドメイン番号（既定 `0`）、およびタイムアウト（既定 `5000` ms）を設定します。
+* **同期・WTB 制御**: オフセット許容値・未来時刻算出・WTB チャネル構成は `LxiSync_WaitPtpLock`・`LxiSync_CalcFutureTime`・`LxiSync_WtbConfig` 等の各コマンドで指定します。
 * **詳細マニュアル**: 各設定項目の詳細および TermEmulator 仮想機器連携手順は、 **[LxiSync アドイン取扱説明書](./Manual/LxiSync/LxiSync取扱説明書.Md)** を参照してください。
 
 ---
