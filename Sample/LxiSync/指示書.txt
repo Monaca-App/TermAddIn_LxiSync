@@ -1,7 +1,7 @@
-ターミナルコマンド実行 を禁止した状態で、以下を実行してください
+﻿ターミナルコマンド実行 を禁止した状態で、以下を実行してください
 ------------------------------------------------------------------------------------------
 
-Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\TermAddIn\LxiSync\LxiSync取扱説明書.Md、および Manual\Apr\TermEmulator\TermEmulator操作説明書.Md を読み込んで、
+Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\TermAddIn\LXI\LxiSync\LxiSync取扱説明書.Md、および Manual\Apr\TermEmulator\TermEmulator操作説明書.Md を読み込んで、
 https://www.keysight.com/ (LXI Clock Synchronization Extended Function Specification) を元に、
 
 Keysight Technologies LXI Class B / PTPv2 同期計測器群 (34470A / N6705C) 用の LxiSync マクロスクリプト自動生成 AI指示書を
@@ -18,7 +18,7 @@ Apr\Term\ExtAnalysis\TermAnalysis.LxiSync\Sample\Keysight_34470A_Sync.temu.xml (
 
 ------------------------------------------------------------------------------------------
 
-Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\TermAddIn\LxiSync\LxiSync取扱説明書.Md、および Manual\Apr\TermEmulator\TermEmulator操作説明書.Md を読み込んで、
+Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\TermAddIn\LXI\LxiSync\LxiSync取扱説明書.Md、および Manual\Apr\TermEmulator\TermEmulator操作説明書.Md を読み込んで、
 https://www.vtiinstruments.com/ (EX1401 User's Manual (IEEE 1588 PTP Synchronization)) を元に、
 
 AMETEK VTI Instruments EX1401 16ch LXI 絶縁熱電対・電圧 DAQ (PTPv2) 用の LxiSync マクロスクリプト自動生成 AI指示書を
@@ -35,7 +35,7 @@ Apr\Term\ExtAnalysis\TermAnalysis.LxiSync\Sample\VTI_EX1401_Sync.temu.xml (TermE
 
 ------------------------------------------------------------------------------------------
 
-Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\TermAddIn\LxiSync\LxiSync取扱説明書.Md、および Manual\Apr\TermEmulator\TermEmulator操作説明書.Md を読み込んで、
+Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\TermAddIn\LXI\LxiSync\LxiSync取扱説明書.Md、および Manual\Apr\TermEmulator\TermEmulator操作説明書.Md を読み込んで、
 https://www.keysight.com/ (LXI Wired Trigger Bus Extended Function Specification) を元に、
 
 Keysight Technologies LXI Wired Trigger Bus (LXI0-LXI7) 同期システム 用の LxiSync マクロスクリプト自動生成 AI指示書を
