@@ -5,15 +5,15 @@ Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\Ter
 https://www.keysight.com/ (LXI Clock Synchronization Extended Function Specification) を元に、
 
 Keysight Technologies LXI Class B / PTPv2 同期計測器群 (34470A / N6705C) 用の LxiSync マクロスクリプト自動生成 AI指示書を
-Apr\Term\ExtAnalysis\TermAnalysis.LxiSync\Sample\Keysight_34470A_Sync_prompt.md として作成してください
+Apr\Term\ExtAnalysis\LXI\TermAnalysis.LxiSync\Sample\Keysight_34470A_Sync_prompt.md として作成してください
 
 続いて その Keysight_34470A_Sync_prompt.md から LxiSync マクロスクリプト を
-Apr\Term\ExtAnalysis\TermAnalysis.LxiSync\Sample\Keysight_34470A_Sync.csv として作成してください
+Apr\Term\ExtAnalysis\LXI\TermAnalysis.LxiSync\Sample\Keysight_34470A_Sync.csv として作成してください
 
 取得回数・サンプリング周期・タイムスタンプ付加の有無をパラメータで指定できるようにしてください。
 
 さらに、上記 Keysight_34470A_Sync.csv の全コマンドに対して実機なしで応答・検証できる TermEmulator 用対向シミュレータプロファイルを
-Apr\Term\ExtAnalysis\TermAnalysis.LxiSync\Sample\Keysight_34470A_Sync.temu.xml (TermEmulatorProfile Version="1.0"、UTF-8 with BOM / CRLF) として作成してください。
+Apr\Term\ExtAnalysis\LXI\TermAnalysis.LxiSync\Sample\Keysight_34470A_Sync.temu.xml (TermEmulatorProfile Version="1.0"、UTF-8 with BOM / CRLF) として作成してください。
 （仮想 LXI アドバタイザ設定、*IDN? および各測定・制御コマンドの応答ルールを含め、LxiMulti の場合は複数チャネルを 1 ファイルに同時定義してください。）
 
 ------------------------------------------------------------------------------------------
@@ -22,15 +22,15 @@ Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\Ter
 https://www.vtiinstruments.com/ (EX1401 User's Manual (IEEE 1588 PTP Synchronization)) を元に、
 
 AMETEK VTI Instruments EX1401 16ch LXI 絶縁熱電対・電圧 DAQ (PTPv2) 用の LxiSync マクロスクリプト自動生成 AI指示書を
-Apr\Term\ExtAnalysis\TermAnalysis.LxiSync\Sample\VTI_EX1401_Sync_prompt.md として作成してください
+Apr\Term\ExtAnalysis\LXI\TermAnalysis.LxiSync\Sample\VTI_EX1401_Sync_prompt.md として作成してください
 
 続いて その VTI_EX1401_Sync_prompt.md から LxiSync マクロスクリプト を
-Apr\Term\ExtAnalysis\TermAnalysis.LxiSync\Sample\VTI_EX1401_Sync.csv として作成してください
+Apr\Term\ExtAnalysis\LXI\TermAnalysis.LxiSync\Sample\VTI_EX1401_Sync.csv として作成してください
 
 取得回数・サンプリング周期・タイムスタンプ付加の有無をパラメータで指定できるようにしてください。
 
 さらに、上記 VTI_EX1401_Sync.csv の全コマンドに対して実機なしで応答・検証できる TermEmulator 用対向シミュレータプロファイルを
-Apr\Term\ExtAnalysis\TermAnalysis.LxiSync\Sample\VTI_EX1401_Sync.temu.xml (TermEmulatorProfile Version="1.0"、UTF-8 with BOM / CRLF) として作成してください。
+Apr\Term\ExtAnalysis\LXI\TermAnalysis.LxiSync\Sample\VTI_EX1401_Sync.temu.xml (TermEmulatorProfile Version="1.0"、UTF-8 with BOM / CRLF) として作成してください。
 （仮想 LXI アドバタイザ設定、*IDN? および各測定・制御コマンドの応答ルールを含め、LxiMulti の場合は複数チャネルを 1 ファイルに同時定義してください。）
 
 ------------------------------------------------------------------------------------------
@@ -39,13 +39,13 @@ Manual\Apr\TermAddIn\マクロスクリプト取扱説明書.Md、Manual\Apr\Ter
 https://www.keysight.com/ (LXI Wired Trigger Bus Extended Function Specification) を元に、
 
 Keysight Technologies LXI Wired Trigger Bus (LXI0-LXI7) 同期システム 用の LxiSync マクロスクリプト自動生成 AI指示書を
-Apr\Term\ExtAnalysis\TermAnalysis.LxiSync\Sample\Keysight_LxiWtb_Sync_prompt.md として作成してください
+Apr\Term\ExtAnalysis\LXI\TermAnalysis.LxiSync\Sample\Keysight_LxiWtb_Sync_prompt.md として作成してください
 
 続いて その Keysight_LxiWtb_Sync_prompt.md から LxiSync マクロスクリプト を
-Apr\Term\ExtAnalysis\TermAnalysis.LxiSync\Sample\Keysight_LxiWtb_Sync.csv として作成してください
+Apr\Term\ExtAnalysis\LXI\TermAnalysis.LxiSync\Sample\Keysight_LxiWtb_Sync.csv として作成してください
 
 取得回数・サンプリング周期・タイムスタンプ付加の有無をパラメータで指定できるようにしてください。
 
 さらに、上記 Keysight_LxiWtb_Sync.csv の全コマンドに対して実機なしで応答・検証できる TermEmulator 用対向シミュレータプロファイルを
-Apr\Term\ExtAnalysis\TermAnalysis.LxiSync\Sample\Keysight_LxiWtb_Sync.temu.xml (TermEmulatorProfile Version="1.0"、UTF-8 with BOM / CRLF) として作成してください。
+Apr\Term\ExtAnalysis\LXI\TermAnalysis.LxiSync\Sample\Keysight_LxiWtb_Sync.temu.xml (TermEmulatorProfile Version="1.0"、UTF-8 with BOM / CRLF) として作成してください。
 （仮想 LXI アドバタイザ設定、*IDN? および各測定・制御コマンドの応答ルールを含め、LxiMulti の場合は複数チャネルを 1 ファイルに同時定義してください。）

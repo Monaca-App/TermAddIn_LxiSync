@@ -11,6 +11,8 @@
       <ProtocolOption Key="IdnResponse" Value="VTI Instruments,EX1401,SN20001,1.80" />
       <ProtocolOption Key="SubAddress" Value="0" />
       <ProtocolOption Key="MulticastAddress" Value="224.0.1.129" />
+      <ProtocolOption Key="EnableAdvertiser" Value="true" />
+      <ProtocolOption Key="AdvertiserHttpPort" Value="8080" />
     </ProtocolOptions>
     <Rules>
       <Rule RuleId="r001" Enabled="true" Name="PTP Sync Ack" Priority="10" PatternType="ContainsAscii" MatchPattern="SYNC" CaseSensitive="false" ReplyPayload="SYNC_LOCKED:EX1401" ReplyIsHex="false" ResponseDelayMs="5" AppendChecksum="None" AppendTerminator="true" MemoryWriteExpression="" />

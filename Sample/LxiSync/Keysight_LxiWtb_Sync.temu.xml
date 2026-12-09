@@ -11,6 +11,8 @@
       <ProtocolOption Key="IdnResponse" Value="Keysight Technologies,L4411A,MY55000001,2.05" />
       <ProtocolOption Key="SubAddress" Value="0" />
       <ProtocolOption Key="MulticastAddress" Value="224.0.1.129" />
+      <ProtocolOption Key="EnableAdvertiser" Value="true" />
+      <ProtocolOption Key="AdvertiserHttpPort" Value="8080" />
     </ProtocolOptions>
     <Rules>
       <Rule RuleId="r001" Enabled="true" Name="WTB Trigger Ack" Priority="10" PatternType="ContainsAscii" MatchPattern="WTB" CaseSensitive="false" ReplyPayload="WTB_ARMED:LXI0" ReplyIsHex="false" ResponseDelayMs="5" AppendChecksum="None" AppendTerminator="true" MemoryWriteExpression="" />

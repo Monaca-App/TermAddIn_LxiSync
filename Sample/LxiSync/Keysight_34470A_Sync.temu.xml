@@ -11,6 +11,8 @@
       <ProtocolOption Key="IdnResponse" Value="Keysight Technologies,34470A,MY57000001,A.03.01" />
       <ProtocolOption Key="SubAddress" Value="0" />
       <ProtocolOption Key="MulticastAddress" Value="224.0.1.129" />
+      <ProtocolOption Key="EnableAdvertiser" Value="true" />
+      <ProtocolOption Key="AdvertiserHttpPort" Value="8080" />
     </ProtocolOptions>
     <Rules>
       <Rule RuleId="r001" Enabled="true" Name="PTP Status" Priority="10" PatternType="ContainsAscii" MatchPattern="PTP" CaseSensitive="false" ReplyPayload="LOCKED,OFFSET_NS=12" ReplyIsHex="false" ResponseDelayMs="5" AppendChecksum="None" AppendTerminator="true" MemoryWriteExpression="" />
