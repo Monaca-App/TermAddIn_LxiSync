@@ -1,6 +1,6 @@
 ; ==============================================================================
 ; Term Macro Script (LxiSync)
-; 生成AI: Antigravity (Gemini)
+; 生成AI: Antigravity (Gemini 4 Carbon (Medium))
 ; 対象機器: LxiSync - LXI Class B / PTPv2 同期計測器群 (34470A / N6705C)
 ; ==============================================================================
 TITLE, "LxiSync - LXI Class B / PTPv2 同期計測器群 (34470A / N6705C)"
@@ -17,6 +17,7 @@ COMMAND, "SYNC_34470A_CHECK_PTP_AND_CALC", "RESULT_DATA"
 ,PARAM, "PTP_STAT", Work, "PTPステータス", ""
 ,PARAM, "PTP_LOCK_STAT", Work, "PTPロック結果", ""
 ,PARAM, "FUTURE_TS", Work, "未来タイムスタンプ", ""
+
 ,SEQUENCE, 5, Time_Stamp, $TIMESTAMP_EN$
 ,SEQUENCE, 10, LxiSync_GetPtpStatus, "$PTP_MCAST$", "PTP_STAT", $PTP_TIMEOUT_MS$
 ,SEQUENCE, 20, Judge, EQU, "$WAIT_LOCK_EN$", "true", #CALC_FUTURE#
@@ -35,6 +36,7 @@ COMMAND, "SYNC_34470A_WTB_SYNC_TRIGGER"
 ,PARAM, "WTB_POLARITY", List, "WTB極性", "RISING", "FALLING", "BOTH"
 ,PARAM, "WTB_CFG", Work, "WTB構成結果", ""
 ,PARAM, "WTB_TRIG", Work, "WTBトリガ結果", ""
+
 ,SEQUENCE, 10, LxiSync_WtbConfig, "$WTB_CH$", "$WTB_MODE$", "$WTB_POLARITY$", "WTB_CFG"
 ,SEQUENCE, 20, LxiSync_WtbTrigger, "$WTB_CH$", "WTB_TRIG"
 ,SEQUENCE, 30, Exit
@@ -43,5 +45,6 @@ COMMAND, "SYNC_34470A_ALIGN_TIMESTAMP_DATA", "ALIGNED_DATA"
 ,PARAM, "TIMESTAMP_SPEC", Text, "入力タイムスタンプ", "1700000000.000000000"
 ,PARAM, "OFFSET_NS", List, "補正オフセット(ns)", "250", "0", "-250", "1000"
 ,PARAM, "ALIGNED_DATA", Range, "時刻軸整列後データ", ""
+
 ,SEQUENCE, 10, LxiSync_AlignTimestamp, "$TIMESTAMP_SPEC$", $OFFSET_NS$, "ALIGNED_DATA"
 ,SEQUENCE, 20, Exit
