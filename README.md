@@ -38,7 +38,7 @@
 4. **Wired Trigger Bus（WTB：`LXI0`〜`LXI7`）の構成・トリガ発火**
    * 8 チャネル（`LXI0`〜`LXI7`）について、動作モード（`DRIVE` / `RECEIVE` / `WIREOR` / `DISABLED`）および極性（`RISING` / `FALLING` / `BOTH`）の構成とソフトウェアトリガ発火・時刻記録を実行できます。
 5. **`TermEmulator` 仮想スレーブ ＆ サンプル 4 点セット同梱**
-   * **サンプル CSV（`*.csv`）・生成 AI プロンプト（`*_prompt.md`）・ActiveX ボタン付き Excel サンプルブック（`*.xlsx`）・TermEmulator 用プロファイル（`*.temu.xml`）の 4 点セット（全 3 機種）** を標準同梱しています。 **[TermEmulator](https://github.com/Monaca-App/TermEmulator)** の `LxiSync` 仮想スレーブ（`TermAddIn_LxiSync.License` 相互共用）と連携して動作を検証できます。
+   * **サンプル CSV（`*.csv`）・生成 AI プロンプト（`*_prompt.md`）・実行ボタン付き Excel サンプルブック（`*.xlsx`・ActiveX 非依存）・TermEmulator 用プロファイル（`*.temu.xml`）の 4 点セット（全 3 機種）** を標準同梱しています。 **[TermEmulator](https://github.com/Monaca-App/TermEmulator)** の `LxiSync` 仮想スレーブ（`TermAddIn_LxiSync.License` 相互共用）と連携して動作を検証できます。
 
 ---
 
